@@ -1,5 +1,5 @@
 {
-  "active_student": "2510370594",
+  "active_student": "2510370150",
   "students": {
     "2510370150": {
       "id": "2510370150",
@@ -8,7 +8,7 @@
       "role": "Team Lead & DSA Specialist",
       "department": "B.Tech CSE \u2014 2nd Year (Sec B)",
       "avatar": "\ud83d\udc69\u200d\ud83d\udcbb",
-      "credits": 95,
+      "credits": 105,
       "streak_days": 4,
       "completed_topics": [
         "Arrays",
@@ -20,17 +20,19 @@
       ],
       "quiz_history": {
         "Arrays": {
-          "score": 4,
+          "score": 3,
           "total": 4,
-          "percentage": 100.0,
+          "percentage": 75.0,
           "points_awarded": 40,
-          "attempted_at": "2026-10-15 16:30"
+          "attempted_at": "2026-10-15 16:30",
+          "attempts_count": 2,
+          "last_retake_at": "2026-11-23 10:11"
         }
       },
       "badges": [
         "streak_starter",
-        "quiz_whiz",
-        "first_step"
+        "first_step",
+        "quiz_whiz"
       ],
       "redemptions": [
         {
@@ -48,6 +50,14 @@
         }
       ],
       "recent_activity": [
+        {
+          "action": "Retook Arrays Quiz: scored 75.0% (Attempt #2, no bonus credits)",
+          "time": "10:11 AM"
+        },
+        {
+          "action": "Finished queue task: 'Read Linked Lists Notes (Singly & Doubly)' (+10 pts)",
+          "time": "11:06 PM"
+        },
         {
           "action": "Completed topic 'Stack (LIFO)' (+15 pts)",
           "time": "02:11 PM"
@@ -248,6 +258,17 @@
       ]
     }
   },
+  "admins": {
+    "ADMIN01": {
+      "id": "ADMIN01",
+      "name": "Prof. Rajesh Sharma",
+      "email": "admin@skillarc.edu",
+      "role": "Administrator",
+      "password": "pbkdf2:sha256:100000:3aa6c732defa6fce4a89dfe2ec3d5d89:f88af8e76b7607b5256c8b03de55b99c24684eae98f5f792365ad9ab6f462bb3",
+      "department": "Faculty of Computer Science & Engineering",
+      "avatar": "\ud83d\udee1\ufe0f"
+    }
+  },
   "leaderboard_sample": [
     {
       "rank": 1,
@@ -326,16 +347,5 @@
       "badges": 1,
       "is_team": false
     }
-  ],
-  "admins": {
-    "ADMIN01": {
-      "id": "ADMIN01",
-      "name": "Prof. Rajesh Sharma",
-      "email": "admin@skillarc.edu",
-      "role": "Administrator",
-      "password": "pbkdf2:sha256:100000:3aa6c732defa6fce4a89dfe2ec3d5d89:f88af8e76b7607b5256c8b03de55b99c24684eae98f5f792365ad9ab6f462bb3",
-      "department": "Faculty of Computer Science & Engineering",
-      "avatar": "\ud83d\udee1\ufe0f"
-    }
-  }
+  ]
 }

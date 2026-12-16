@@ -1,0 +1,1600 @@
+{
+  "DSA": {
+    "Arrays": {
+      "title": "Arrays in C",
+      "difficulty": "Easy",
+      "estimated_time": "45 mins",
+      "description": "Fundamental contiguous data structure supporting constant-time index access and sequential memory traversal.",
+      "resources": [
+        {
+          "id": "arrays_yt_1",
+          "title": "Arrays in C Programming - Full Tutorial by Neso Academy",
+          "url": "https://www.youtube.com/watch?v=1uR4tL-UugM",
+          "topic": "Arrays",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:43:58.220154+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "arrays_yt_2",
+          "title": "Array Data Structure in 10 Minutes - Bro Code",
+          "url": "https://www.youtube.com/watch?v=4TgtQ_5970M",
+          "topic": "Arrays",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:43:58.440799+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "arrays_pr_3",
+          "title": "Two Sum (Array Search)",
+          "url": "https://leetcode.com/problems/two-sum/",
+          "topic": "Arrays",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #1",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "arrays_pr_4",
+          "title": "Remove Duplicates from Sorted Array",
+          "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "topic": "Arrays",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #26",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "arrays_pr_5",
+          "title": "Array Data Structure Complete Practice",
+          "url": "https://www.geeksforgeeks.org/array-data-structure-guide/",
+          "topic": "Arrays",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Arrays in C Programming - Full Tutorial by Neso Academy",
+          "url": "https://www.youtube.com/watch?v=1uR4tL-UugM",
+          "status": "unavailable"
+        },
+        {
+          "title": "Array Data Structure in 10 Minutes - Bro Code",
+          "url": "https://www.youtube.com/watch?v=4TgtQ_5970M",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #1",
+          "title": "Two Sum (Array Search)",
+          "url": "https://leetcode.com/problems/two-sum/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #26",
+          "title": "Remove Duplicates from Sorted Array",
+          "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Array Data Structure Complete Practice",
+          "url": "https://www.geeksforgeeks.org/array-data-structure-guide/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Stack": {
+      "title": "Stack (LIFO) in C",
+      "difficulty": "Medium",
+      "estimated_time": "60 mins",
+      "description": "LIFO linear structure essential for expression parsing, backtracking, and call-stack management.",
+      "resources": [
+        {
+          "id": "stack_yt_1",
+          "title": "Stack Data Structure - Introduction and Array Implementation (Neso Academy)",
+          "url": "https://www.youtube.com/watch?v=sFVxsglODoo",
+          "topic": "Stack",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (mycodeschool) via oEmbed",
+          "last_checked": "2026-12-16T07:43:58.634533+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "stack_yt_2",
+          "title": "Valid Parentheses using Stack - NeetCode",
+          "url": "https://www.youtube.com/watch?v=WTzjT244D1E",
+          "topic": "Stack",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:43:58.846199+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "stack_pr_3",
+          "title": "Valid Parentheses (Classic Stack Problem)",
+          "url": "https://leetcode.com/problems/valid-parentheses/",
+          "topic": "Stack",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #20",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "stack_pr_4",
+          "title": "Min Stack Implementation",
+          "url": "https://leetcode.com/problems/min-stack/",
+          "topic": "Stack",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #155",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "stack_pr_5",
+          "title": "Stack Data Structure Operations & Problems",
+          "url": "https://www.geeksforgeeks.org/stack-data-structure/",
+          "topic": "Stack",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Stack Data Structure - Introduction and Array Implementation (Neso Academy)",
+          "url": "https://www.youtube.com/watch?v=sFVxsglODoo",
+          "status": "available"
+        },
+        {
+          "title": "Valid Parentheses using Stack - NeetCode",
+          "url": "https://www.youtube.com/watch?v=WTzjT244D1E",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #20",
+          "title": "Valid Parentheses (Classic Stack Problem)",
+          "url": "https://leetcode.com/problems/valid-parentheses/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #155",
+          "title": "Min Stack Implementation",
+          "url": "https://leetcode.com/problems/min-stack/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Stack Data Structure Operations & Problems",
+          "url": "https://www.geeksforgeeks.org/stack-data-structure/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Queue": {
+      "title": "Queue (FIFO) & Circular Queue in C",
+      "difficulty": "Medium",
+      "estimated_time": "60 mins",
+      "description": "FIFO linear structure used in operating system scheduling, print buffering, and breadth-first search.",
+      "resources": [
+        {
+          "id": "queue_yt_1",
+          "title": "Queue Data Structure & Circular Queue - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=okr-XE8yTO8",
+          "topic": "Queue",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (mycodeschool) via oEmbed",
+          "last_checked": "2026-12-16T07:43:59.040440+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "queue_yt_2",
+          "title": "Queue Implementation in C - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=dn0MTs4wAHA",
+          "topic": "Queue",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:43:59.314037+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "queue_pr_3",
+          "title": "Design Circular Queue",
+          "url": "https://leetcode.com/problems/design-circular-queue/",
+          "topic": "Queue",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #622",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "queue_pr_4",
+          "title": "Implement Queue using Stacks",
+          "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+          "topic": "Queue",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #232",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "queue_pr_5",
+          "title": "Queue Data Structure Full Guide",
+          "url": "https://www.geeksforgeeks.org/queue-data-structure/",
+          "topic": "Queue",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Queue Data Structure & Circular Queue - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=okr-XE8yTO8",
+          "status": "available"
+        },
+        {
+          "title": "Queue Implementation in C - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=dn0MTs4wAHA",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #622",
+          "title": "Design Circular Queue",
+          "url": "https://leetcode.com/problems/design-circular-queue/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #232",
+          "title": "Implement Queue using Stacks",
+          "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Queue Data Structure Full Guide",
+          "url": "https://www.geeksforgeeks.org/queue-data-structure/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Linked_Lists": {
+      "title": "Linked Lists in C (Singly, Doubly, Circular)",
+      "difficulty": "Medium",
+      "estimated_time": "60 mins",
+      "description": "Dynamic node-based linear structure eliminating fixed-size limitations through pointer linking.",
+      "resources": [
+        {
+          "id": "linked_lists_yt_1",
+          "title": "Linked List Data Structure (C Implementation) - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=R9PTBwOzceo",
+          "topic": "Linked_Lists",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (Neso Academy) via oEmbed",
+          "last_checked": "2026-12-16T07:43:59.511806+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "linked_lists_yt_2",
+          "title": "Reverse a Linked List - NeetCode",
+          "url": "https://www.youtube.com/watch?v=G0_I-ZF0S38",
+          "topic": "Linked_Lists",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "available",
+          "status_reason": "Publicly accessible (NeetCode) via oEmbed",
+          "last_checked": "2026-12-16T07:43:59.705182+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "linked_lists_pr_3",
+          "title": "Reverse Linked List",
+          "url": "https://leetcode.com/problems/reverse-linked-list/",
+          "topic": "Linked_Lists",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #206",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "linked_lists_pr_4",
+          "title": "Linked List Cycle Detection",
+          "url": "https://leetcode.com/problems/linked-list-cycle/",
+          "topic": "Linked_Lists",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #141",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "linked_lists_pr_5",
+          "title": "Singly Linked List Implementation & Operations",
+          "url": "https://www.geeksforgeeks.org/data-structures/linked-list/",
+          "topic": "Linked_Lists",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Linked List Data Structure (C Implementation) - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=R9PTBwOzceo",
+          "status": "available"
+        },
+        {
+          "title": "Reverse a Linked List - NeetCode",
+          "url": "https://www.youtube.com/watch?v=G0_I-ZF0S38",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #206",
+          "title": "Reverse Linked List",
+          "url": "https://leetcode.com/problems/reverse-linked-list/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #141",
+          "title": "Linked List Cycle Detection",
+          "url": "https://leetcode.com/problems/linked-list-cycle/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Singly Linked List Implementation & Operations",
+          "url": "https://www.geeksforgeeks.org/data-structures/linked-list/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Trees": {
+      "title": "Trees & Binary Search Trees (BST) in C",
+      "difficulty": "Hard",
+      "estimated_time": "75 mins",
+      "description": "Hierarchical data structure with recursive ordering property enabling O(log n) average search and insertion.",
+      "resources": [
+        {
+          "id": "trees_yt_1",
+          "title": "Binary Search Tree (BST) Complete Guide - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=pYT9F8_LFTM",
+          "topic": "Trees",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (mycodeschool) via oEmbed",
+          "last_checked": "2026-12-16T07:43:59.901834+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "trees_yt_2",
+          "title": "Binary Tree Inorder, Preorder, Postorder Traversals - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=4_UDUj1j1GQ",
+          "topic": "Trees",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:00.108888+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "trees_pr_3",
+          "title": "Binary Tree Inorder Traversal",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+          "topic": "Trees",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #94",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "trees_pr_4",
+          "title": "Search in a Binary Search Tree",
+          "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+          "topic": "Trees",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #700",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "trees_pr_5",
+          "title": "Binary Search Tree (BST) Guide",
+          "url": "https://www.geeksforgeeks.org/binary-search-tree-data-structure/",
+          "topic": "Trees",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Binary Search Tree (BST) Complete Guide - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=pYT9F8_LFTM",
+          "status": "available"
+        },
+        {
+          "title": "Binary Tree Inorder, Preorder, Postorder Traversals - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=4_UDUj1j1GQ",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #94",
+          "title": "Binary Tree Inorder Traversal",
+          "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #700",
+          "title": "Search in a Binary Search Tree",
+          "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Binary Search Tree (BST) Guide",
+          "url": "https://www.geeksforgeeks.org/binary-search-tree-data-structure/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Graphs": {
+      "title": "Graphs & Graph Traversals (BFS & DFS) in C",
+      "difficulty": "Hard",
+      "estimated_time": "80 mins",
+      "description": "Non-linear network model representing pairwise relations using Adjacency Matrices and Adjacency Lists.",
+      "resources": [
+        {
+          "id": "graphs_yt_1",
+          "title": "Graph Data Structure Introduction - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=pcKY4hjDrxk",
+          "topic": "Graphs",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (Abdul Bari) via oEmbed",
+          "last_checked": "2026-12-16T07:44:00.321540+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "graphs_yt_2",
+          "title": "Breadth First Search (BFS) and Depth First Search (DFS) - FreeCodeCamp",
+          "url": "https://www.youtube.com/watch?v=tWVWeAqZ0WU",
+          "topic": "Graphs",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "available",
+          "status_reason": "Publicly accessible (freeCodeCamp.org) via oEmbed",
+          "last_checked": "2026-12-16T07:44:00.518145+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "graphs_pr_3",
+          "title": "Number of Islands (Graph DFS/BFS)",
+          "url": "https://leetcode.com/problems/number-of-islands/",
+          "topic": "Graphs",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #200",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "graphs_pr_4",
+          "title": "Clone Graph",
+          "url": "https://leetcode.com/problems/clone-graph/",
+          "topic": "Graphs",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #133",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "graphs_pr_5",
+          "title": "Graph Data Structure Tutorial",
+          "url": "https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/",
+          "topic": "Graphs",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Graph Data Structure Introduction - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=pcKY4hjDrxk",
+          "status": "available"
+        },
+        {
+          "title": "Breadth First Search (BFS) and Depth First Search (DFS) - FreeCodeCamp",
+          "url": "https://www.youtube.com/watch?v=tWVWeAqZ0WU",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #200",
+          "title": "Number of Islands (Graph DFS/BFS)",
+          "url": "https://leetcode.com/problems/number-of-islands/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #133",
+          "title": "Clone Graph",
+          "url": "https://leetcode.com/problems/clone-graph/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Graph Data Structure Tutorial",
+          "url": "https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Searching": {
+      "title": "Searching Algorithms (Linear & Binary Search) in C",
+      "difficulty": "Easy",
+      "estimated_time": "40 mins",
+      "description": "Algorithmic methods for key retrieval comparing linear sequential scans with divide-and-conquer binary search.",
+      "resources": [
+        {
+          "id": "searching_yt_1",
+          "title": "Binary Search Algorithm in 5 Minutes - Bro Code",
+          "url": "https://www.youtube.com/watch?v=fOMG1q36UuA",
+          "topic": "Searching",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:00.720454+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "searching_yt_2",
+          "title": "Linear and Binary Search Analysis - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=jXZfbeYdKmM",
+          "topic": "Searching",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:00.930498+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "searching_pr_3",
+          "title": "Binary Search",
+          "url": "https://leetcode.com/problems/binary-search/",
+          "topic": "Searching",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #704",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "searching_pr_4",
+          "title": "Search Insert Position",
+          "url": "https://leetcode.com/problems/search-insert-position/",
+          "topic": "Searching",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #35",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "searching_pr_5",
+          "title": "Searching Algorithms Complete Guide",
+          "url": "https://www.geeksforgeeks.org/searching-algorithms/",
+          "topic": "Searching",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Binary Search Algorithm in 5 Minutes - Bro Code",
+          "url": "https://www.youtube.com/watch?v=fOMG1q36UuA",
+          "status": "unavailable"
+        },
+        {
+          "title": "Linear and Binary Search Analysis - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=jXZfbeYdKmM",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #704",
+          "title": "Binary Search",
+          "url": "https://leetcode.com/problems/binary-search/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #35",
+          "title": "Search Insert Position",
+          "url": "https://leetcode.com/problems/search-insert-position/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Searching Algorithms Complete Guide",
+          "url": "https://www.geeksforgeeks.org/searching-algorithms/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Sorting": {
+      "title": "Sorting Algorithms (Bubble, Selection, Insertion, Merge, Quick) in C",
+      "difficulty": "Medium",
+      "estimated_time": "70 mins",
+      "description": "Comparative exploration of quadratic O(n^2) and log-linear O(n log n) sorting algorithms.",
+      "resources": [
+        {
+          "id": "sorting_yt_1",
+          "title": "Quick Sort Algorithm - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=7h1s2SojIRw",
+          "topic": "Sorting",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (Abdul Bari) via oEmbed",
+          "last_checked": "2026-12-16T07:44:01.133528+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "sorting_yt_2",
+          "title": "Merge Sort Algorithm - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=jlHkDBEumP0",
+          "topic": "Sorting",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "available",
+          "status_reason": "Publicly accessible (Jenny's Lectures CS IT) via oEmbed",
+          "last_checked": "2026-12-16T07:44:01.329931+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "sorting_pr_3",
+          "title": "Sort an Array",
+          "url": "https://leetcode.com/problems/sort-an-array/",
+          "topic": "Sorting",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #912",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "sorting_pr_4",
+          "title": "Sort Colors (Dutch National Flag)",
+          "url": "https://leetcode.com/problems/sort-colors/",
+          "topic": "Sorting",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #75",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "sorting_pr_5",
+          "title": "Sorting Algorithms Practice",
+          "url": "https://www.geeksforgeeks.org/sorting-algorithms/",
+          "topic": "Sorting",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Quick Sort Algorithm - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=7h1s2SojIRw",
+          "status": "available"
+        },
+        {
+          "title": "Merge Sort Algorithm - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=jlHkDBEumP0",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #912",
+          "title": "Sort an Array",
+          "url": "https://leetcode.com/problems/sort-an-array/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #75",
+          "title": "Sort Colors (Dutch National Flag)",
+          "url": "https://leetcode.com/problems/sort-colors/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Sorting Algorithms Practice",
+          "url": "https://www.geeksforgeeks.org/sorting-algorithms/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Hashing": {
+      "title": "Hashing & Collision Handling in C",
+      "difficulty": "Medium",
+      "estimated_time": "55 mins",
+      "description": "Direct memory mapping via hash functions with Open Addressing (Linear Probing) and Separate Chaining.",
+      "resources": [
+        {
+          "id": "hashing_yt_1",
+          "title": "Hashing Technique and Collision Resolution - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=mFY0J5W8Udk",
+          "topic": "Hashing",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (Abdul Bari) via oEmbed",
+          "last_checked": "2026-12-16T07:44:01.624879+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "hashing_yt_2",
+          "title": "Hash Table Explained with Code - CS Dojo",
+          "url": "https://www.youtube.com/watch?v=ea8BRGxGmlA",
+          "topic": "Hashing",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "available",
+          "status_reason": "Publicly accessible (codebasics) via oEmbed",
+          "last_checked": "2026-12-16T07:44:01.825124+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "hashing_pr_3",
+          "title": "Two Sum (Hash Map Solution)",
+          "url": "https://leetcode.com/problems/two-sum/",
+          "topic": "Hashing",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #1",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "hashing_pr_4",
+          "title": "Contains Duplicate",
+          "url": "https://leetcode.com/problems/contains-duplicate/",
+          "topic": "Hashing",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #217",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "hashing_pr_5",
+          "title": "Hashing Data Structure Guide",
+          "url": "https://www.geeksforgeeks.org/hashing-data-structure/",
+          "topic": "Hashing",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Hashing Technique and Collision Resolution - Abdul Bari",
+          "url": "https://www.youtube.com/watch?v=mFY0J5W8Udk",
+          "status": "available"
+        },
+        {
+          "title": "Hash Table Explained with Code - CS Dojo",
+          "url": "https://www.youtube.com/watch?v=ea8BRGxGmlA",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #1",
+          "title": "Two Sum (Hash Map Solution)",
+          "url": "https://leetcode.com/problems/two-sum/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #217",
+          "title": "Contains Duplicate",
+          "url": "https://leetcode.com/problems/contains-duplicate/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Hashing Data Structure Guide",
+          "url": "https://www.geeksforgeeks.org/hashing-data-structure/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Advanced_DSA": {
+      "title": "Advanced DSA Concepts (Pointers, DMA, Recursion, Sparse Matrices)",
+      "difficulty": "Hard",
+      "estimated_time": "65 mins",
+      "description": "Low-level heap management using malloc/free, pointer arithmetic, recursion, and stack expression parsing.",
+      "resources": [
+        {
+          "id": "advanced_dsa_yt_1",
+          "title": "Pointers and Dynamic Memory in C - Harvard CS50",
+          "url": "https://www.youtube.com/watch?v=2wAm3zCjW0Q",
+          "topic": "Advanced_DSA",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:02.017837+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "advanced_dsa_yt_2",
+          "title": "Infix to Postfix Conversion using Stack - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=vq-nUFGoG4Q",
+          "topic": "Advanced_DSA",
+          "track": "DSA",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:02.229667+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "advanced_dsa_pr_3",
+          "title": "Evaluate Reverse Polish Notation",
+          "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+          "topic": "Advanced_DSA",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #150",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "advanced_dsa_pr_4",
+          "title": "Pow(x, n) using Recursion",
+          "url": "https://leetcode.com/problems/powx-n/",
+          "topic": "Advanced_DSA",
+          "track": "DSA",
+          "type": "practice",
+          "platform": "LeetCode #50",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "advanced_dsa_pr_5",
+          "title": "Sparse Matrix and Representation",
+          "url": "https://www.geeksforgeeks.org/sparse-matrix-representation/",
+          "topic": "Advanced_DSA",
+          "track": "DSA",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Pointers and Dynamic Memory in C - Harvard CS50",
+          "url": "https://www.youtube.com/watch?v=2wAm3zCjW0Q",
+          "status": "unavailable"
+        },
+        {
+          "title": "Infix to Postfix Conversion using Stack - Neso Academy",
+          "url": "https://www.youtube.com/watch?v=vq-nUFGoG4Q",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #150",
+          "title": "Evaluate Reverse Polish Notation",
+          "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "LeetCode #50",
+          "title": "Pow(x, n) using Recursion",
+          "url": "https://leetcode.com/problems/powx-n/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Sparse Matrix and Representation",
+          "url": "https://www.geeksforgeeks.org/sparse-matrix-representation/",
+          "status": "unchecked"
+        }
+      ]
+    }
+  },
+  "OOPS": {
+    "Classes_Objects": {
+      "title": "Classes and Objects in C++",
+      "difficulty": "Easy",
+      "estimated_time": "40 mins",
+      "description": "The building blocks of OOP. Blueprint (Class) and real-world instances (Objects) with state and behavior.",
+      "resources": [
+        {
+          "id": "classes_objects_yt_1",
+          "title": "C++ Classes and Objects - The Cherno",
+          "url": "https://www.youtube.com/watch?v=2BP8Nhxjr1I",
+          "topic": "Classes_Objects",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:02.514054+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "classes_objects_pr_2",
+          "title": "Classes and Objects in C++",
+          "url": "https://www.hackerrank.com/challenges/classes-objects/problem",
+          "topic": "Classes_Objects",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "HackerRank",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "C++ Classes and Objects - The Cherno",
+          "url": "https://www.youtube.com/watch?v=2BP8Nhxjr1I",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "HackerRank",
+          "title": "Classes and Objects in C++",
+          "url": "https://www.hackerrank.com/challenges/classes-objects/problem",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Constructors": {
+      "title": "Constructors and Destructors in C++",
+      "difficulty": "Easy",
+      "estimated_time": "45 mins",
+      "description": "Special member functions automatically invoked to initialize and clean up object memory (Default, Parameterized, Copy).",
+      "resources": [
+        {
+          "id": "constructors_yt_1",
+          "title": "Constructors in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=FXhALMsHwEY",
+          "topic": "Constructors",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (The Cherno) via oEmbed",
+          "last_checked": "2026-12-16T07:44:02.698539+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "constructors_pr_2",
+          "title": "Constructors in C++ Practice Problems",
+          "url": "https://www.geeksforgeeks.org/constructors-c/",
+          "topic": "Constructors",
+          "track": "OOPS",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Constructors in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=FXhALMsHwEY",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Constructors in C++ Practice Problems",
+          "url": "https://www.geeksforgeeks.org/constructors-c/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Inheritance": {
+      "title": "Inheritance in C++",
+      "difficulty": "Medium",
+      "estimated_time": "50 mins",
+      "description": "Code reuse mechanism where derived classes inherit data members and member functions from base classes.",
+      "resources": [
+        {
+          "id": "inheritance_yt_1",
+          "title": "Inheritance in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=X8nYM8wdNRE",
+          "topic": "Inheritance",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (The Cherno) via oEmbed",
+          "last_checked": "2026-12-16T07:44:02.884282+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "inheritance_pr_2",
+          "title": "Inheritance Introduction in C++",
+          "url": "https://www.hackerrank.com/challenges/inheritance-introduction/problem",
+          "topic": "Inheritance",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "HackerRank",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Inheritance in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=X8nYM8wdNRE",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "HackerRank",
+          "title": "Inheritance Introduction in C++",
+          "url": "https://www.hackerrank.com/challenges/inheritance-introduction/problem",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Polymorphism": {
+      "title": "Polymorphism & Virtual Functions in C++",
+      "difficulty": "Medium",
+      "estimated_time": "55 mins",
+      "description": "Compile-time (function/operator overloading) and runtime (virtual functions and dynamic binding) polymorphism.",
+      "resources": [
+        {
+          "id": "polymorphism_yt_1",
+          "title": "Virtual Functions and Runtime Polymorphism in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=oIV2K4NhEAo",
+          "topic": "Polymorphism",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:03.098402+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "polymorphism_pr_2",
+          "title": "Object Oriented Design & Function Overriding",
+          "url": "https://leetcode.com/problemset/all/",
+          "topic": "Polymorphism",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "LeetCode #704",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Virtual Functions and Runtime Polymorphism in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=oIV2K4NhEAo",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #704",
+          "title": "Object Oriented Design & Function Overriding",
+          "url": "https://leetcode.com/problemset/all/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "CPP_Fundamentals": {
+      "title": "C++ Fundamentals, Namespaces & Functions",
+      "difficulty": "Easy",
+      "estimated_time": "40 mins",
+      "description": "Foundational modern C++ features: standard I/O streams, namespaces, function overloading, default arguments, and inline functions.",
+      "resources": [
+        {
+          "id": "cpp_fundamentals_yt_1",
+          "title": "C++ Programming Course - Beginner to Advanced (FreeCodeCamp)",
+          "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+          "topic": "CPP_Fundamentals",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "available",
+          "status_reason": "Publicly accessible (freeCodeCamp.org) via oEmbed",
+          "last_checked": "2026-12-16T07:44:03.282355+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "cpp_fundamentals_yt_2",
+          "title": "Function Overloading and Inline Functions in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=mQeR_91Wl5M",
+          "topic": "CPP_Fundamentals",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:03.485198+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "cpp_fundamentals_pr_3",
+          "title": "Functions in C++",
+          "url": "https://www.hackerrank.com/challenges/c-tutorial-functions/problem",
+          "topic": "CPP_Fundamentals",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "HackerRank",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "cpp_fundamentals_pr_4",
+          "title": "Function Overloading in C++ Practice",
+          "url": "https://www.geeksforgeeks.org/function-overloading-c/",
+          "topic": "CPP_Fundamentals",
+          "track": "OOPS",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "C++ Programming Course - Beginner to Advanced (FreeCodeCamp)",
+          "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+          "status": "available"
+        },
+        {
+          "title": "Function Overloading and Inline Functions in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=mQeR_91Wl5M",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "HackerRank",
+          "title": "Functions in C++",
+          "url": "https://www.hackerrank.com/challenges/c-tutorial-functions/problem",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "Function Overloading in C++ Practice",
+          "url": "https://www.geeksforgeeks.org/function-overloading-c/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Exception_FileIO": {
+      "title": "Exception Handling & File Streams in C++",
+      "difficulty": "Medium",
+      "estimated_time": "50 mins",
+      "description": "Robust runtime error handling via try/catch/throw blocks and persistent file stream I/O using ifstream/ofstream.",
+      "resources": [
+        {
+          "id": "exception_fileio_yt_1",
+          "title": "Exception Handling in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=s5tN4hTfP_k",
+          "topic": "Exception_FileIO",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:03.982540+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "exception_fileio_yt_2",
+          "title": "File Handling in C++ (fstream, ifstream, ofstream) - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=8V4aQ0V_8xI",
+          "topic": "Exception_FileIO",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:04.202042+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "exception_fileio_pr_3",
+          "title": "C++ Exception Handling",
+          "url": "https://www.hackerrank.com/challenges/exceptional-server/problem",
+          "topic": "Exception_FileIO",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "HackerRank",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "exception_fileio_pr_4",
+          "title": "File Handling in C++ Tutorial",
+          "url": "https://www.geeksforgeeks.org/file-handling-c-classes/",
+          "topic": "Exception_FileIO",
+          "track": "OOPS",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "Exception Handling in C++ - The Cherno",
+          "url": "https://www.youtube.com/watch?v=s5tN4hTfP_k",
+          "status": "unavailable"
+        },
+        {
+          "title": "File Handling in C++ (fstream, ifstream, ofstream) - Jenny's Lectures",
+          "url": "https://www.youtube.com/watch?v=8V4aQ0V_8xI",
+          "status": "unavailable"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "HackerRank",
+          "title": "C++ Exception Handling",
+          "url": "https://www.hackerrank.com/challenges/exceptional-server/problem",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "File Handling in C++ Tutorial",
+          "url": "https://www.geeksforgeeks.org/file-handling-c-classes/",
+          "status": "unchecked"
+        }
+      ]
+    },
+    "Templates_STL": {
+      "title": "Templates & Standard Template Library (STL) in C++",
+      "difficulty": "Hard",
+      "estimated_time": "70 mins",
+      "description": "Generic programming with function and class templates alongside industry-standard STL containers (vector, map, set, stack, queue).",
+      "resources": [
+        {
+          "id": "templates_stl_yt_1",
+          "title": "C++ STL Full Tutorial - Luv",
+          "url": "https://www.youtube.com/watch?v=zGoQUz3gGmM",
+          "topic": "Templates_STL",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "primary",
+          "status": "unavailable",
+          "status_reason": "Video deleted or does not exist (oEmbed 404)",
+          "last_checked": "2026-12-16T07:44:04.409309+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "templates_stl_yt_2",
+          "title": "Templates in C++ Explained - The Cherno",
+          "url": "https://www.youtube.com/watch?v=I-hZkUa9mIs",
+          "topic": "Templates_STL",
+          "track": "OOPS",
+          "type": "youtube",
+          "platform": "YouTube",
+          "priority": "alternative",
+          "status": "available",
+          "status_reason": "Publicly accessible (The Cherno) via oEmbed",
+          "last_checked": "2026-12-16T07:44:04.610427+00:00",
+          "check_method": "oembed"
+        },
+        {
+          "id": "templates_stl_pr_3",
+          "title": "Top K Frequent Elements (using STL Map/Priority Queue)",
+          "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+          "topic": "Templates_STL",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "LeetCode #347",
+          "priority": "primary",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "templates_stl_pr_4",
+          "title": "C++ Class Template Specialization",
+          "url": "https://www.hackerrank.com/challenges/cpp-class-template-specialization/problem",
+          "topic": "Templates_STL",
+          "track": "OOPS",
+          "type": "practice",
+          "platform": "HackerRank",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        },
+        {
+          "id": "templates_stl_pr_5",
+          "title": "The C++ Standard Template Library (STL)",
+          "url": "https://www.geeksforgeeks.org/the-c-standard-template-library-stl/",
+          "topic": "Templates_STL",
+          "track": "OOPS",
+          "type": "documentation",
+          "platform": "GeeksforGeeks",
+          "priority": "alternative",
+          "status": "unchecked",
+          "status_reason": "Not checked yet",
+          "last_checked": null,
+          "check_method": "none"
+        }
+      ],
+      "youtube": [
+        {
+          "title": "C++ STL Full Tutorial - Luv",
+          "url": "https://www.youtube.com/watch?v=zGoQUz3gGmM",
+          "status": "unavailable"
+        },
+        {
+          "title": "Templates in C++ Explained - The Cherno",
+          "url": "https://www.youtube.com/watch?v=I-hZkUa9mIs",
+          "status": "available"
+        }
+      ],
+      "practice": [
+        {
+          "platform": "LeetCode #347",
+          "title": "Top K Frequent Elements (using STL Map/Priority Queue)",
+          "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+          "status": "unchecked"
+        },
+        {
+          "platform": "HackerRank",
+          "title": "C++ Class Template Specialization",
+          "url": "https://www.hackerrank.com/challenges/cpp-class-template-specialization/problem",
+          "status": "unchecked"
+        },
+        {
+          "platform": "GeeksforGeeks",
+          "title": "The C++ Standard Template Library (STL)",
+          "url": "https://www.geeksforgeeks.org/the-c-standard-template-library-stl/",
+          "status": "unchecked"
+        }
+      ]
+    }
+  }
+}

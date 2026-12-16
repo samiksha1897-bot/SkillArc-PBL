@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "tracks": {
+    "DSA": {
+      "key": "DSA",
+      "subject_label": "DSA (C)",
+      "title": "Data Structures and Algorithms in C",
+      "lead": "Samiksha Gurung",
+      "subtitle": "Procedural memory layout, pointers, linear & non-linear structures.",
+      "badge_bg": "#e0e7ff",
+      "badge_fg": "#3730a3",
+      "base_dir": "Phase-2/DSA",
+      "code_language": "c"
+    },
+    "OOPS": {
+      "key": "OOPS",
+      "subject_label": "OOP (C++)",
+      "title": "Object-Oriented Programming in C++",
+      "lead": "Tanisha Rai",
+      "subtitle": "Encapsulation, inheritance, dynamic polymorphism, file I/O & STL.",
+      "badge_bg": "#fae8ff",
+      "badge_fg": "#86198f",
+      "base_dir": "Phase-2/OOPS",
+      "code_language": "cpp"
+    }
+  },
+  "topics": [
+    {
+      "id": "Arrays",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Arrays in C",
+      "difficulty": "Easy",
+      "time": "45 mins",
+      "description": "Fundamental contiguous data structure supporting constant-time index access and sequential memory traversal.",
+      "subtopics": ["1D Arrays", "2D Row-Major Layout", "Pointer Arithmetic", "Static Allocation"],
+      "keywords": "Contiguous memory layout, 1D/2D index calculation, random access O(1), pointer offset",
+      "content_dir": "Phase-2/DSA/Arrays",
+      "prerequisites": []
+    },
+    {
+      "id": "Stack",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Stack (LIFO)",
+      "difficulty": "Medium",
+      "time": "60 mins",
+      "description": "LIFO linear structure essential for expression parsing, backtracking, and call-stack management.",
+      "subtopics": ["Push & Pop", "Overflow & Underflow", "Postfix Evaluation", "Call Stack"],
+      "keywords": "Last In First Out, push, pop, peek, postfix evaluation, call stack, LIFO",
+      "content_dir": "Phase-2/DSA/Stack",
+      "fallback_dirs": ["Phase-2/DSA/Stacks"],
+      "prerequisites": ["Arrays"]
+    },
+    {
+      "id": "Queue",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Queue & Circular Queue",
+      "difficulty": "Medium",
+      "time": "60 mins",
+      "description": "FIFO linear structure used in operating system scheduling, print buffering, and breadth-first search.",
+      "subtopics": ["Linear Queue", "Circular Queue Modulo", "Enqueue & Dequeue", "BFS Buffering"],
+      "keywords": "First In First Out, circular wrap-around modulo, breadth-first search, FIFO",
+      "content_dir": "Phase-2/DSA/Queue",
+      "prerequisites": ["Arrays"]
+    },
+    {
+      "id": "Linked_Lists",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Linked Lists (Singly, Doubly, Circular)",
+      "difficulty": "Medium",
+      "time": "60 mins",
+      "description": "Dynamic node-based linear structure eliminating fixed-size limitations through pointer linking.",
+      "subtopics": ["Singly Linked List", "Doubly Linked List", "Circular Linked List", "In-Place Reversal"],
+      "keywords": "Dynamic nodes, next/prev pointers, head/tail insertion, reversal, cycle detection",
+      "content_dir": "Phase-2/DSA/Linked_Lists",
+      "prerequisites": ["Arrays"]
+    },
+    {
+      "id": "Trees",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Trees & Binary Search Trees (BST)",
+      "difficulty": "Hard",
+      "time": "75 mins",
+      "description": "Hierarchical data structure with recursive ordering property enabling O(log n) average search and insertion.",
+      "subtopics": ["Binary Tree Basics", "Inorder / Preorder / Postorder", "BST Search & Insert", "Leaf Node Counting"],
+      "keywords": "Hierarchical nodes, root, leaf, BST invariant, Inorder, Preorder, Postorder traversals",
+      "content_dir": "Phase-2/DSA/Trees",
+      "prerequisites": ["Linked_Lists"]
+    },
+    {
+      "id": "Graphs",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Graphs & Graph Traversals (BFS & DFS)",
+      "difficulty": "Hard",
+      "time": "80 mins",
+      "description": "Non-linear network model representing pairwise relations using Adjacency Matrices and Adjacency Lists.",
+      "subtopics": ["Adjacency Matrix", "Adjacency List", "Breadth-First Search (BFS)", "Depth-First Search (DFS)"],
+      "keywords": "Adjacency Matrix, Adjacency List, Breadth-First Search, Depth-First Search, DAG, cycles",
+      "content_dir": "Phase-2/DSA/Graphs",
+      "prerequisites": ["Trees", "Queue"]
+    },
+    {
+      "id": "Searching",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Searching (Linear & Binary Search)",
+      "difficulty": "Easy",
+      "time": "40 mins",
+      "description": "Algorithmic methods for key retrieval comparing linear sequential scans with divide-and-conquer binary search.",
+      "subtopics": ["Linear Search", "Iterative Binary Search", "Recursive Binary Search", "Complexity Analysis"],
+      "keywords": "Sequential scan O(n), Divide and Conquer binary search O(log n), integer overflow mid",
+      "content_dir": "Phase-2/DSA/Searching",
+      "prerequisites": ["Arrays"]
+    },
+    {
+      "id": "Sorting",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Sorting (Bubble, Insertion, Merge, Quick)",
+      "difficulty": "Medium",
+      "time": "70 mins",
+      "description": "Comparative exploration of quadratic O(n^2) and log-linear O(n log n) sorting algorithms.",
+      "subtopics": ["Bubble Sort", "Selection & Insertion Sort", "Merge Sort", "Quick Sort"],
+      "keywords": "Comparison sorts, Bubble, Insertion, Merge O(n log n), Quick Sort partition, stability",
+      "content_dir": "Phase-2/DSA/Sorting",
+      "prerequisites": ["Searching"]
+    },
+    {
+      "id": "Hashing",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Hashing & Collision Handling",
+      "difficulty": "Medium",
+      "time": "55 mins",
+      "description": "Direct memory mapping via hash functions with Open Addressing (Linear Probing) and Separate Chaining.",
+      "subtopics": ["Hash Functions", "Hash Tables", "Linear Probing", "Separate Chaining"],
+      "keywords": "Hash functions, Hash Tables, Open Addressing, Linear Probing, Separate Chaining, Load Factor",
+      "content_dir": "Phase-2/DSA/Hashing",
+      "prerequisites": ["Linked_Lists"]
+    },
+    {
+      "id": "Advanced_DSA",
+      "track": "DSA",
+      "subject": "DSA (C)",
+      "name": "Advanced DSA (Pointers, DMA, Recursion)",
+      "difficulty": "Hard",
+      "time": "65 mins",
+      "description": "Low-level heap management using malloc/free, pointer arithmetic, recursion, and stack expression parsing.",
+      "subtopics": ["Dynamic Memory (malloc/free)", "Dangling Pointers", "Recursion Stack", "Sparse Matrices"],
+      "keywords": "Dynamic memory allocation, malloc, calloc, free, dangling pointer, sparse matrix, infix to postfix",
+      "content_dir": "Phase-2/DSA/Advanced_DSA",
+      "prerequisites": ["Stack"]
+    },
+    {
+      "id": "CPP_Fundamentals",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "C++ Fundamentals & Functions",
+      "difficulty": "Easy",
+      "time": "40 mins",
+      "description": "Foundational modern C++ features: standard I/O streams, namespaces, function overloading, default arguments, and inline functions.",
+      "subtopics": ["cin & cout Streams", "Namespaces", "Function Overloading", "Inline & Default Args"],
+      "keywords": "cin, cout, namespace std, function overloading, default arguments, inline functions",
+      "content_dir": "Phase-2/OOPS/CPP_Fundamentals",
+      "prerequisites": []
+    },
+    {
+      "id": "Classes_Objects",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Classes and Objects",
+      "difficulty": "Easy",
+      "time": "40 mins",
+      "description": "The building blocks of OOP. Blueprint (Class) and real-world instances (Objects) with state and behavior.",
+      "subtopics": ["Class Blueprint", "Access Specifiers", "Encapsulation", "this Pointer"],
+      "keywords": "Blueprint, encapsulation, access specifiers, public, private, protected, this pointer",
+      "content_dir": "Phase-2/OOPS/classes_objects",
+      "fallback_dirs": ["Phase-2/OOPS/Classes_Objects"],
+      "prerequisites": ["CPP_Fundamentals"]
+    },
+    {
+      "id": "Constructors",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Constructors & Destructors",
+      "difficulty": "Easy",
+      "time": "45 mins",
+      "description": "Special member functions automatically invoked to initialize and clean up object memory (Default, Parameterized, Copy).",
+      "subtopics": ["Default & Parameterized", "Copy Constructor", "Destructor Cleanup", "Static & Friend Members"],
+      "keywords": "Default constructor, parameterized, copy constructor, destructor ~ClassName, static members, friends",
+      "content_dir": "Phase-2/OOPS/Constructors",
+      "prerequisites": ["Classes_Objects"]
+    },
+    {
+      "id": "Inheritance",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Inheritance & Virtual Base Classes",
+      "difficulty": "Medium",
+      "time": "50 mins",
+      "description": "Code reuse mechanism where derived classes inherit data members and member functions from base classes.",
+      "subtopics": ["Single & Multilevel", "Multiple & Hierarchical", "Diamond Problem", "Virtual Base Classes"],
+      "keywords": "Single, multiple, multilevel, hierarchical, hybrid, diamond problem, virtual inheritance",
+      "content_dir": "Phase-2/OOPS/Inheritance",
+      "prerequisites": ["Constructors"]
+    },
+    {
+      "id": "Polymorphism",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Polymorphism & Virtual Functions",
+      "difficulty": "Medium",
+      "time": "55 mins",
+      "description": "Compile-time (function/operator overloading) and runtime (virtual functions and dynamic binding) polymorphism.",
+      "subtopics": ["Operator Overloading", "Virtual Functions", "Pure Virtual & Abstract Class", "vtable Dispatch"],
+      "keywords": "Compile-time overloading, runtime virtual functions, pure virtual = 0, abstract classes, vtable, operator overloading",
+      "content_dir": "Phase-2/OOPS/Polymorphism",
+      "prerequisites": ["Inheritance"]
+    },
+    {
+      "id": "Exception_FileIO",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Exception Handling & File Streams",
+      "difficulty": "Medium",
+      "time": "50 mins",
+      "description": "Robust runtime error handling via try/catch/throw blocks and persistent file stream I/O using ifstream/ofstream.",
+      "subtopics": ["try / catch / throw", "std::exception", "ifstream & ofstream", "fstream File Modes"],
+      "keywords": "try, catch, throw, std::exception, ifstream, ofstream, fstream, append mode, file handling",
+      "content_dir": "Phase-2/OOPS/Exception_FileIO",
+      "prerequisites": ["Classes_Objects"]
+    },
+    {
+      "id": "Templates_STL",
+      "track": "OOPS",
+      "subject": "OOP (C++)",
+      "name": "Templates & STL Containers",
+      "difficulty": "Hard",
+      "time": "70 mins",
+      "description": "Generic programming with function and class templates alongside industry-standard STL containers (vector, map, set, stack, queue).",
+      "subtopics": ["Function & Class Templates", "vector, list & deque", "map & set", "Iterators & std::sort"],
+      "keywords": "Function templates, class templates, vector, list, map, set, stack, queue, std::sort, iterators",
+      "content_dir": "Phase-2/OOPS/Templates_STL",
+      "prerequisites": ["Polymorphism"]
+    }
+  ],
+  "badges": {
+    "first_step": {
+      "name": "First Step",
+      "icon": "🥉",
+      "desc": "Completed your first learning topic on SkillArc."
+    },
+    "streak_starter": {
+      "name": "Streak Starter",
+      "icon": "🔥",
+      "desc": "Maintained an active 3+ day learning streak."
+    },
+    "quiz_whiz": {
+      "name": "Quiz Whiz",
+      "icon": "⚡",
+      "desc": "Scored 80% or higher on an interactive topic quiz."
+    },
+    "dsa_explorer": {
+      "name": "DSA Explorer",
+      "icon": "💡",
+      "desc": "Completed all core DSA modules in C."
+    },
+    "cpp_cadet": {
+      "name": "C++ Cadet",
+      "icon": "🛡️",
+      "desc": "Completed Object-Oriented C++ programming topics."
+    },
+    "knowledge_sharer": {
+      "name": "Knowledge Sharer",
+      "icon": "🌟",
+      "desc": "Shared a helpful revision note with the community."
+    }
+  },
+  "default_study_queue": [
+    {
+      "task": "Read Linked Lists Notes (Singly & Doubly)",
+      "topic": "Linked_Lists",
+      "type": "Concept"
+    },
+    {
+      "task": "Take Binary Search Quiz (10 Questions)",
+      "topic": "Searching",
+      "type": "Quiz"
+    },
+    {
+      "task": "Explore C++ Virtual Base Classes & Diamond Problem",
+      "topic": "Inheritance",
+      "type": "OOP"
+    }
+  ]
+}

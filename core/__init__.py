@@ -1,9 +1,6 @@
 """
-SkillArc Core Architecture Package — Phase III
-Contains genuine DSA and OOP foundational engines powering the SkillArc platform:
-- Security & Password Hashing (PBKDF2-HMAC-SHA256 with individual salts)
-- DSA Engine (Min-Heap Leaderboard, Trie Autocomplete, Keyword Inverted Index, Course Graph DAG, Navigation Stack, FIFO Task Queue, Singly Linked List Activity Feed)
-- OOP Models (User base class, StudentUser & AdminUser inheritance, ProgressTracker composition, LearningModule abstraction)
+SkillArc Core Architecture Package — Phase III (Enhanced Data-Driven Architecture)
+Contains genuine DSA, OOP, Security, Storage, Content Loading, Analytics, and Resource Management engines.
 """
 
 from .security import hash_password, verify_password, migrate_passwords
@@ -25,6 +22,42 @@ from .oop_models import (
     DSAModule,
     OOPModule
 )
+from .storage import (
+    load_json,
+    save_json,
+    validate_student_state,
+    validate_quizzes,
+    validate_rewards,
+    validate_shared_notes
+)
+from .content_loader import (
+    load_curriculum,
+    resolve_topic_content_dir,
+    read_topic_markdown,
+    build_prerequisite_graph_from_curriculum,
+    build_search_structures_from_curriculum
+)
+from .resource_manager import (
+    load_resources,
+    save_resources,
+    normalize_resources_data,
+    check_resource_availability,
+    check_topic_resources,
+    resolve_topic_resources,
+    add_resource,
+    update_resource,
+    remove_resource,
+    extract_youtube_video_id,
+    build_youtube_search_fallback_url,
+    is_cache_fresh
+)
+from .analytics import (
+    check_badges,
+    compute_student_metrics,
+    compute_cohort_analytics,
+    generate_cohort_csv,
+    generate_student_detailed_csv
+)
 
 __all__ = [
     "hash_password",
@@ -43,5 +76,33 @@ __all__ = [
     "AdminUser",
     "LearningModule",
     "DSAModule",
-    "OOPModule"
+    "OOPModule",
+    "load_json",
+    "save_json",
+    "validate_student_state",
+    "validate_quizzes",
+    "validate_rewards",
+    "validate_shared_notes",
+    "load_curriculum",
+    "resolve_topic_content_dir",
+    "read_topic_markdown",
+    "build_prerequisite_graph_from_curriculum",
+    "build_search_structures_from_curriculum",
+    "load_resources",
+    "save_resources",
+    "normalize_resources_data",
+    "check_resource_availability",
+    "check_topic_resources",
+    "resolve_topic_resources",
+    "add_resource",
+    "update_resource",
+    "remove_resource",
+    "extract_youtube_video_id",
+    "build_youtube_search_fallback_url",
+    "is_cache_fresh",
+    "check_badges",
+    "compute_student_metrics",
+    "compute_cohort_analytics",
+    "generate_cohort_csv",
+    "generate_student_detailed_csv"
 ]
