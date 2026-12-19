@@ -8,7 +8,10 @@
     "content": "In C, 2D arrays are stored in Row-Major order! Formula for element (i, j): Address = Base + (i * TotalColumns + j) * sizeof(element). Remember: in C, the rightmost index changes fastest!",
     "timestamp": "2026-10-14 14:30",
     "likes": 12,
-    "is_sample": true
+    "is_sample": true,
+    "author_name": "Rohan Deshmukh",
+    "author_id": "2510370211",
+    "date": "2026-10-14 14:30"
   },
   {
     "id": "note-2",
@@ -19,7 +22,10 @@
     "content": "Whenever you encounter an operand (number), push to stack. Whenever you encounter an operator (+, -, *, /), pop two operands, apply operator: second_popped <op> first_popped, and push the result back!",
     "timestamp": "2026-10-15 11:15",
     "likes": 19,
-    "is_sample": true
+    "is_sample": true,
+    "author_name": "Ananya Sharma",
+    "author_id": "2510370188",
+    "date": "2026-10-15 11:15"
   },
   {
     "id": "note-3",
@@ -30,7 +36,10 @@
     "content": "Why is (rear + 1) % SIZE == front full? Because we leave one slot empty or check if incrementing rear hits front. Drawing a clock face makes circular queue 10x easier to explain in vivas!",
     "timestamp": "2026-10-15 16:45",
     "likes": 15,
-    "is_sample": true
+    "is_sample": true,
+    "author_name": "Kavya Nair",
+    "author_id": "2510370420",
+    "date": "2026-10-15 16:45"
   },
   {
     "id": "note-4",
@@ -41,6 +50,9 @@
     "content": "In public inheritance, public stays public, protected stays protected. In protected inheritance, both become protected. In private inheritance, everything inherited becomes private in the derived class!",
     "timestamp": "2026-10-16 09:20",
     "likes": 24,
-    "is_sample": true
+    "is_sample": true,
+    "author_name": "Tanisha Rai",
+    "author_id": "2510370080",
+    "date": "2026-10-16 09:20"
   }
 ]

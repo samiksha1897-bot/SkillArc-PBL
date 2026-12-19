@@ -1272,7 +1272,7 @@
           "priority": "primary",
           "status": "unavailable",
           "status_reason": "Video deleted or does not exist (oEmbed 404)",
-          "last_checked": "2026-12-16T07:44:03.098402+00:00",
+          "last_checked": "2026-12-16T08:16:59.843984+00:00",
           "check_method": "oembed"
         },
         {
@@ -1284,10 +1284,10 @@
           "type": "practice",
           "platform": "LeetCode #704",
           "priority": "primary",
-          "status": "unchecked",
-          "status_reason": "Not checked yet",
-          "last_checked": null,
-          "check_method": "none"
+          "status": "unknown",
+          "status_reason": "Verification blocked or rate-limited (HTTP 403)",
+          "last_checked": "2026-12-16T08:17:00.021776+00:00",
+          "check_method": "http_head"
         }
       ],
       "youtube": [
@@ -1302,7 +1302,7 @@
           "platform": "LeetCode #704",
           "title": "Object Oriented Design & Function Overriding",
           "url": "https://leetcode.com/problemset/all/",
-          "status": "unchecked"
+          "status": "unknown"
         }
       ]
     },

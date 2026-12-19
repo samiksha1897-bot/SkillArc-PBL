@@ -6,13 +6,19 @@
       "name": "Samiksha Gurung",
       "email": "samiksha1897@gmail.com",
       "role": "Team Lead & DSA Specialist",
-      "department": "B.Tech CSE \u2014 2nd Year (Sec B)",
-      "avatar": "\ud83d\udc69\u200d\ud83d\udcbb",
-      "credits": 105,
+      "department": "B.Tech CSE — 2nd Year (Sec B)",
+      "avatar": "👩‍💻",
+      "credits": 235,
       "streak_days": 4,
       "completed_topics": [
         "Arrays",
-        "Stack"
+        "Stack",
+        "Polymorphism",
+        "Searching",
+        "Sorting",
+        "Classes_Objects",
+        "Inheritance",
+        "Graphs"
       ],
       "in_progress_topics": [
         "Stack",
@@ -27,12 +33,22 @@
           "attempted_at": "2026-10-15 16:30",
           "attempts_count": 2,
           "last_retake_at": "2026-11-23 10:11"
+        },
+        "Polymorphism": {
+          "score": 3,
+          "total": 3,
+          "percentage": 100.0,
+          "points_awarded": 25,
+          "attempts_count": 2,
+          "attempted_at": "2026-12-16 13:47",
+          "last_retake_at": "2026-12-16 13:48"
         }
       },
       "badges": [
+        "quiz_whiz",
         "streak_starter",
-        "first_step",
-        "quiz_whiz"
+        "cpp_cadet",
+        "first_step"
       ],
       "redemptions": [
         {
@@ -50,6 +66,46 @@
         }
       ],
       "recent_activity": [
+        {
+          "action": "Completed topic 'Graphs & Graph Traversals (BFS & DFS)' (+15 pts)",
+          "time": "01:51 PM"
+        },
+        {
+          "action": "Completed topic 'Inheritance & Virtual Base Classes' (+15 pts)",
+          "time": "01:50 PM"
+        },
+        {
+          "action": "Completed topic 'Classes and Objects' (+15 pts)",
+          "time": "01:50 PM"
+        },
+        {
+          "action": "Marked 'Advanced DSA (Pointers, DMA, Recursion)' as In-Progress",
+          "time": "01:50 PM"
+        },
+        {
+          "action": "Completed topic 'Sorting (Bubble, Insertion, Merge, Quick)' (+15 pts)",
+          "time": "01:50 PM"
+        },
+        {
+          "action": "Completed topic 'Searching (Linear & Binary Search)' (+15 pts)",
+          "time": "01:50 PM"
+        },
+        {
+          "action": "Completed topic 'Advanced DSA (Pointers, DMA, Recursion)' (+15 pts)",
+          "time": "01:49 PM"
+        },
+        {
+          "action": "Completed topic 'Polymorphism & Virtual Functions' (+15 pts)",
+          "time": "01:49 PM"
+        },
+        {
+          "action": "Retook Polymorphism Quiz: scored 100.0% (Attempt #2, no bonus credits)",
+          "time": "01:48 PM"
+        },
+        {
+          "action": "Scored 66.7% on Polymorphism Quiz (+25 pts)",
+          "time": "01:47 PM"
+        },
         {
           "action": "Retook Arrays Quiz: scored 75.0% (Attempt #2, no bonus credits)",
           "time": "10:11 AM"
@@ -90,9 +146,9 @@
       "name": "Vaibhavi Thapliyal",
       "email": "vaibhavithapliyal23@gmail.com",
       "role": "Interface & Gamification Lead",
-      "department": "B.Tech CSE \u2014 2nd Year (Sec B)",
-      "avatar": "\ud83d\udc69\u200d\ud83c\udfa8",
-      "credits": 160,
+      "department": "B.Tech CSE — 2nd Year (Sec B)",
+      "avatar": "👩‍🎨",
+      "credits": 190,
       "streak_days": 5,
       "completed_topics": [
         "Arrays"
@@ -115,6 +171,15 @@
           "percentage": 75.0,
           "points_awarded": 30,
           "attempted_at": "2026-10-15 14:10"
+        },
+        "Linked_Lists": {
+          "score": 4,
+          "total": 4,
+          "percentage": 100.0,
+          "points_awarded": 30,
+          "attempts_count": 2,
+          "attempted_at": "2026-12-16 13:42",
+          "last_retake_at": "2026-12-16 13:42"
         }
       },
       "badges": [
@@ -124,6 +189,14 @@
       ],
       "redemptions": [],
       "recent_activity": [
+        {
+          "action": "Retook Linked_Lists Quiz: scored 100.0% (Attempt #2, no bonus credits)",
+          "time": "01:42 PM"
+        },
+        {
+          "action": "Scored 50.0% on Linked_Lists Quiz (+30 pts)",
+          "time": "01:42 PM"
+        },
         {
           "action": "Marked 'Stack (LIFO)' as In-Progress",
           "time": "02:13 PM"
@@ -148,8 +221,8 @@
       "name": "Tanisha Rai",
       "email": "tanishaarai17@gmail.com",
       "role": "C++ OOP & Engine Lead",
-      "department": "B.Tech CSE \u2014 2nd Year (Sec B)",
-      "avatar": "\ud83d\udc69\u200d\ud83d\udd2c",
+      "department": "B.Tech CSE — 2nd Year (Sec B)",
+      "avatar": "👩‍🔬",
       "credits": 165,
       "streak_days": 4,
       "completed_topics": [
@@ -203,8 +276,8 @@
       "email": "vanshikaparmar0729@gmail.com",
       "password": "pbkdf2:sha256:100000:cc83b85fc5db8b7984df5f0a09a2ecc2:098ee706c12094a9429296417ed2b30c7b3c0242560d9b13d2a9205ffda0ffbf",
       "role": "Student Learner",
-      "department": "B.Tech IT \u2014 2nd Year",
-      "avatar": "\ud83c\udf93",
+      "department": "B.Tech IT — 2nd Year",
+      "avatar": "🎓",
       "credits": 50,
       "streak_days": 1,
       "completed_topics": [],
@@ -233,8 +306,8 @@
       "email": "vashishthanaina@gmail.com",
       "password": "pbkdf2:sha256:100000:f028a1485b90f6e02f5c92981c7047be:cf37e7956a2c6a06f8fff7005c97338eb576710abe6c4e9e984f4932297e8b3c",
       "role": "Student Learner",
-      "department": "B.Tech CSE \u2014 2nd Year (Sec A)",
-      "avatar": "\ud83c\udf93",
+      "department": "B.Tech CSE — 2nd Year (Sec A)",
+      "avatar": "🎓",
       "credits": 50,
       "streak_days": 1,
       "completed_topics": [],
@@ -266,7 +339,7 @@
       "role": "Administrator",
       "password": "pbkdf2:sha256:100000:3aa6c732defa6fce4a89dfe2ec3d5d89:f88af8e76b7607b5256c8b03de55b99c24684eae98f5f792365ad9ab6f462bb3",
       "department": "Faculty of Computer Science & Engineering",
-      "avatar": "\ud83d\udee1\ufe0f"
+      "avatar": "🛡️"
     }
   },
   "leaderboard_sample": [
